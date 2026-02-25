@@ -1,0 +1,53 @@
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center; /* centre horizontal */
+  align-items: center;     /* centre vertical */
+  background: #0f0f0f;
+}
+
+body {
+  background: #0f0f0f;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+.cyber-btn {
+  position: relative;
+  padding: 15px 40px;
+  font-size: 18px;
+  color: white;
+  background: transparent;
+  border: 2px solid #00f7ff;
+  border-radius: 8px;
+  cursor: pointer;
+  overflow: hidden;
+  transition: 0.3s;
+}
+
+.cyber-btn::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(120deg, transparent, #00f7ff, transparent);
+  opacity: 0;
+  transition: 0.5s;
+}
+
+.cyber-btn:hover::before {
+  opacity: 1;
+  animation: glow 1.5s infinite;
+}
+
+.cyber-btn:hover {
+  box-shadow: 0 0 20px #00f7ff, 0 0 40px #00f7ff;
+}
+
+@keyframes glow {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(100%); }
+}
